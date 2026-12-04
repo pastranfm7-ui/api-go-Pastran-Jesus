@@ -1,6 +1,6 @@
 ## Datos del estudiante
 * **Nombre:** Jesus Alejandro Pastran Diaz
-* **Cédula:** Terminada en 8
+* **Cédula:** Terminada en 8 (31969458)
 * **Asignatura:** Paradigma de Programación I (Go)
 * **Institución:** IUTEPAL - Sede Valencia
 
